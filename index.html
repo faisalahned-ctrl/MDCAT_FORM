@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MDCAT MAN Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MDCAT MAN Registration Form</h1>
+        <p>Fill the form to join MDCAT MAN JEET MCQs Bundle.</p>
+
+        <form id="mdcatForm">
+            <label>Full Name</label>
+            <input type="text" id="fullName" placeholder="Your Full Name" required>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <label>WhatsApp Number</label>
+            <input type="tel" id="phone" placeholder="+92xxxxxxxxxx" required>
+
+            <label>Discount Code</label>
+            <input type="text" id="discountCode" placeholder="Enter Discount Code">
+
+            <label>Bundle</label>
+            <select id="package">
+                <option value="jeet">JEET MCQs Bundle</option>
+                <option value="full">Full MDCAT MAN Package</option>
+            </select>
+
+            <label>Payment Screenshot (optional)</label>
+            <input type="file" id="paymentProof" accept="image/*">
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p class="note">We will contact you on WhatsApp after verification.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
